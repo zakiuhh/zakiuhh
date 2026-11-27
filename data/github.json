@@ -1,5 +1,5 @@
 {
- "contributions": 451,
+ "contributions": 455,
  "events": [
   {
    "kind": "push",
@@ -34,14 +34,21 @@
  ],
  "profile": {
   "followers": 10,
-  "public_repos": 29
+  "public_repos": 30
  },
  "repos": [
   {
    "fork": false,
+   "language": "JavaScript",
+   "name": "slides",
+   "pushed_at": "2026-11-27T11:36:10Z",
+   "stars": 0
+  },
+  {
+   "fork": false,
    "language": "Python",
    "name": "zakiuhh",
-   "pushed_at": "2026-11-25T12:47:02Z",
+   "pushed_at": "2026-11-26T12:23:11Z",
    "stars": 0
   },
   {
