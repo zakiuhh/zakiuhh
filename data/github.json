@@ -1,6 +1,24 @@
 {
- "contributions": 516,
+ "contributions": 521,
  "events": [
+  {
+   "kind": "push",
+   "repo": "parhai-plan",
+   "text": "pushed 1 commit",
+   "when": "2026-12-02T17:42:16Z"
+  },
+  {
+   "kind": "push",
+   "repo": "parhai-plan",
+   "text": "pushed 1 commit",
+   "when": "2026-11-30T17:46:17Z"
+  },
+  {
+   "kind": "push",
+   "repo": "parhai-plan",
+   "text": "pushed 1 commit",
+   "when": "2026-11-30T15:39:11Z"
+  },
   {
    "kind": "push",
    "repo": "parhai-plan",
@@ -12,28 +30,10 @@
    "repo": "parhai-plan",
    "text": "pushed 1 commit",
    "when": "2026-12-01T01:58:37Z"
-  },
-  {
-   "kind": "push",
-   "repo": "parhai-plan",
-   "text": "pushed 1 commit",
-   "when": "2026-11-28T23:00:28Z"
-  },
-  {
-   "kind": "push",
-   "repo": "parhai-plan",
-   "text": "pushed 1 commit",
-   "when": "2026-11-30T19:01:34Z"
-  },
-  {
-   "kind": "push",
-   "repo": "parhai-plan",
-   "text": "pushed 1 commit",
-   "when": "2026-11-30T16:49:50Z"
   }
  ],
  "profile": {
-  "followers": 11,
+  "followers": 12,
   "public_repos": 31
  },
  "repos": [
@@ -41,14 +41,14 @@
    "fork": false,
    "language": "JavaScript",
    "name": "parhai-plan",
-   "pushed_at": "2026-12-01T02:37:41Z",
+   "pushed_at": "2026-12-03T01:41:15Z",
    "stars": 0
   },
   {
    "fork": false,
    "language": "Python",
    "name": "zakiuhh",
-   "pushed_at": "2026-11-30T13:30:00Z",
+   "pushed_at": "2026-12-01T20:56:11Z",
    "stars": 0
   },
   {
