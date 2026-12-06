@@ -5,6 +5,18 @@
    "kind": "push",
    "repo": "slides",
    "text": "pushed 1 commit",
+   "when": "2026-12-04T22:35:16Z"
+  },
+  {
+   "kind": "push",
+   "repo": "slides",
+   "text": "pushed 1 commit",
+   "when": "2026-12-04T22:12:29Z"
+  },
+  {
+   "kind": "push",
+   "repo": "slides",
+   "text": "pushed 1 commit",
    "when": "2026-12-04T21:48:04Z"
   },
   {
@@ -18,18 +30,6 @@
    "repo": "parhai-plan",
    "text": "pushed 1 commit",
    "when": "2026-12-03T12:00:12Z"
-  },
-  {
-   "kind": "push",
-   "repo": "parhai-plan",
-   "text": "pushed 1 commit",
-   "when": "2026-12-03T08:34:58Z"
-  },
-  {
-   "kind": "push",
-   "repo": "slides",
-   "text": "pushed 1 commit",
-   "when": "2026-12-04T21:57:12Z"
   }
  ],
  "profile": {
@@ -37,6 +37,13 @@
   "public_repos": 32
  },
  "repos": [
+  {
+   "fork": false,
+   "language": "Python",
+   "name": "zakiuhh",
+   "pushed_at": "2026-12-05T11:51:05Z",
+   "stars": 0
+  },
   {
    "fork": false,
    "language": "Java",
@@ -49,13 +56,6 @@
    "language": "JavaScript",
    "name": "slides",
    "pushed_at": "2026-12-04T22:58:59Z",
-   "stars": 0
-  },
-  {
-   "fork": false,
-   "language": "Python",
-   "name": "zakiuhh",
-   "pushed_at": "2026-12-04T04:10:31Z",
    "stars": 0
   },
   {
