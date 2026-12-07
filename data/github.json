@@ -1,6 +1,24 @@
 {
- "contributions": 540,
+ "contributions": 546,
  "events": [
+  {
+   "kind": "push",
+   "repo": "cac-fx",
+   "text": "pushed 1 commit",
+   "when": "2026-12-04T20:58:32Z"
+  },
+  {
+   "kind": "push",
+   "repo": "cac-fx",
+   "text": "pushed 1 commit",
+   "when": "2026-12-06T18:30:20Z"
+  },
+  {
+   "kind": "push",
+   "repo": "cac-fx",
+   "text": "pushed 1 commit",
+   "when": "2026-12-06T19:33:00Z"
+  },
   {
    "kind": "push",
    "repo": "slides",
@@ -12,43 +30,25 @@
    "repo": "slides",
    "text": "pushed 1 commit",
    "when": "2026-12-04T22:12:29Z"
-  },
-  {
-   "kind": "push",
-   "repo": "slides",
-   "text": "pushed 1 commit",
-   "when": "2026-12-04T21:48:04Z"
-  },
-  {
-   "kind": "push",
-   "repo": "slides",
-   "text": "pushed 1 commit",
-   "when": "2026-12-04T21:02:34Z"
-  },
-  {
-   "kind": "push",
-   "repo": "parhai-plan",
-   "text": "pushed 1 commit",
-   "when": "2026-12-03T12:00:12Z"
   }
  ],
  "profile": {
-  "followers": 12,
+  "followers": 13,
   "public_repos": 32
  },
  "repos": [
   {
    "fork": false,
-   "language": "Python",
-   "name": "zakiuhh",
-   "pushed_at": "2026-12-05T11:51:05Z",
-   "stars": 0
+   "language": "Java",
+   "name": "cac-fx",
+   "pushed_at": "2026-12-06T19:32:59Z",
+   "stars": 3
   },
   {
    "fork": false,
-   "language": "Java",
-   "name": "cac-fx",
-   "pushed_at": "2026-12-04T23:08:51Z",
+   "language": "Python",
+   "name": "zakiuhh",
+   "pushed_at": "2026-12-06T11:47:56Z",
    "stars": 0
   },
   {
