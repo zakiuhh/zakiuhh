@@ -5,6 +5,18 @@
    "kind": "push",
    "repo": "slides",
    "text": "pushed 1 commit",
+   "when": "2026-12-09T07:49:42Z"
+  },
+  {
+   "kind": "push",
+   "repo": "slides",
+   "text": "pushed 1 commit",
+   "when": "2026-12-09T07:31:58Z"
+  },
+  {
+   "kind": "push",
+   "repo": "slides",
+   "text": "pushed 1 commit",
    "when": "2026-12-08T04:14:55Z"
   },
   {
@@ -18,18 +30,6 @@
    "repo": "slides",
    "text": "pushed 1 commit",
    "when": "2026-12-07T21:35:59Z"
-  },
-  {
-   "kind": "push",
-   "repo": "cac-fx",
-   "text": "pushed 1 commit",
-   "when": "2026-12-04T20:58:32Z"
-  },
-  {
-   "kind": "push",
-   "repo": "cac-fx",
-   "text": "pushed 1 commit",
-   "when": "2026-12-06T18:30:20Z"
   }
  ],
  "profile": {
@@ -39,16 +39,16 @@
  "repos": [
   {
    "fork": false,
-   "language": "JavaScript",
-   "name": "slides",
-   "pushed_at": "2026-12-09T07:50:00Z",
+   "language": "Python",
+   "name": "zakiuhh",
+   "pushed_at": "2026-12-09T16:31:27Z",
    "stars": 0
   },
   {
    "fork": false,
-   "language": "Python",
-   "name": "zakiuhh",
-   "pushed_at": "2026-12-08T14:18:40Z",
+   "language": "JavaScript",
+   "name": "slides",
+   "pushed_at": "2026-12-09T07:50:00Z",
    "stars": 0
   },
   {
