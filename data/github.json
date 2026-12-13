@@ -1,6 +1,18 @@
 {
- "contributions": 554,
+ "contributions": 558,
  "events": [
+  {
+   "kind": "push",
+   "repo": "codearena",
+   "text": "pushed 1 commit",
+   "when": "2026-12-12T22:37:43Z"
+  },
+  {
+   "kind": "push",
+   "repo": "codearena",
+   "text": "pushed 1 commit",
+   "when": "2026-12-12T22:50:30Z"
+  },
   {
    "kind": "push",
    "repo": "slides",
@@ -18,30 +30,25 @@
    "repo": "slides",
    "text": "pushed 1 commit",
    "when": "2026-12-09T07:31:58Z"
-  },
-  {
-   "kind": "push",
-   "repo": "slides",
-   "text": "pushed 1 commit",
-   "when": "2026-12-08T04:14:55Z"
-  },
-  {
-   "kind": "push",
-   "repo": "slides",
-   "text": "pushed 1 commit",
-   "when": "2026-12-08T04:18:00Z"
   }
  ],
  "profile": {
   "followers": 13,
-  "public_repos": 32
+  "public_repos": 33
  },
  "repos": [
   {
    "fork": false,
+   "language": "Java",
+   "name": "codearena",
+   "pushed_at": "2026-12-13T03:49:29Z",
+   "stars": 0
+  },
+  {
+   "fork": false,
    "language": "Python",
    "name": "zakiuhh",
-   "pushed_at": "2026-12-11T19:25:29Z",
+   "pushed_at": "2026-12-12T18:02:31Z",
    "stars": 0
   },
   {
